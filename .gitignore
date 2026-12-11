@@ -1,0 +1,19 @@
+# build / cache
+__pycache__/
+*.pyc
+dist/
+.ipynb_checkpoints/
+
+# local delivery copies and personal documents (names, netids, emails)
+CS 441 - Final Project Proposal.pdf
+TAmeeting.pdf
+proposal_form_answers.md
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code local state
+.claude/

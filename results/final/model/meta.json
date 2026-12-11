@@ -1,0 +1,35 @@
+{
+ "columns": [
+  "depth",
+  "width",
+  "positions",
+  "out_dim",
+  "ffn_mult",
+  "n_heads",
+  "batch_size",
+  "n_params",
+  "param_gib",
+  "grad_gib",
+  "optimizer_gib",
+  "activation_gib",
+  "formula_gib",
+  "family_mlp",
+  "family_cnn",
+  "family_transformer",
+  "precision_fp32",
+  "precision_amp_fp16",
+  "precision_amp_bf16",
+  "precision_bf16",
+  "optimizer_sgd",
+  "optimizer_sgd_momentum",
+  "optimizer_adam",
+  "optimizer_adamw",
+  "grad_checkpoint"
+ ],
+ "target": "log(measured_reserved_gib / formula_gib)",
+ "safety_factor": {
+  "95": 0.975,
+  "99": 1.075
+ },
+ "trained_on": 1154
+}

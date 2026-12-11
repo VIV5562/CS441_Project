@@ -1,0 +1,3 @@
+# keep Unix line endings everywhere: the shell scripts run on Linux (NCSA Delta)
+* text=auto eol=lf
+*.png binary

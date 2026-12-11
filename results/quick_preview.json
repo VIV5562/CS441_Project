@@ -1,0 +1,61 @@
+{
+ "note": "PRELIMINARY 5-fold random CV on the training sweep",
+ "n": 1822,
+ "formula": {
+  "mae_gib_over_4gib": 4.962,
+  "mape_over_4gib": 0.2379,
+  "op_recall_95": [
+   1.215,
+   0.9521,
+   0.0633
+  ],
+  "op_recall_99": [
+   1.765,
+   0.991,
+   0.2158
+  ],
+  "mae_by_arch": {
+   "cnn": 9.274,
+   "mlp": 3.221,
+   "transformer": 3.218
+  }
+ },
+ "linear": {
+  "mae_gib_over_4gib": 3.979,
+  "mape_over_4gib": 0.1853,
+  "op_recall_95": [
+   0.975,
+   0.9506,
+   0.0919
+  ],
+  "op_recall_99": [
+   1.26,
+   0.991,
+   0.1915
+  ],
+  "mae_by_arch": {
+   "cnn": 5.153,
+   "mlp": 3.642,
+   "transformer": 3.423
+  }
+ },
+ "gbt": {
+  "mae_gib_over_4gib": 1.028,
+  "mape_over_4gib": 0.0547,
+  "op_recall_95": [
+   0.98,
+   0.9521,
+   0.0139
+  ],
+  "op_recall_99": [
+   1.03,
+   0.991,
+   0.0511
+  ],
+  "mae_by_arch": {
+   "cnn": 1.011,
+   "mlp": 0.545,
+   "transformer": 1.324
+  }
+ }
+}
